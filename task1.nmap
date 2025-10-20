@@ -1,0 +1,938 @@
+inmap 127.0.0.0/24 -v
+Starting Nmap 7.98 ( https://nmap.org ) at 2025-10-20 21:24 +0530
+Initiating Ping Scan at 21:24
+Scanning 256 hosts [2 ports/host]
+Completed Ping Scan at 21:24, 0.36s elapsed (256 total hosts)
+Initiating Parallel DNS resolution of 254 hosts. at 21:24
+Completed Parallel DNS resolution of 254 hosts. at 21:24, 4.50s elapsed
+Nmap scan report for 127.0.0.0 [host down]
+Initiating Connect Scan at 21:24
+Scanning 64 hosts [1000 ports/host]
+Connect Scan Timing: About 33.15% done; ETC: 21:26 (0:01:03 remaining)
+Completed Connect Scan against 127.0.0.22 in 86.62s (63 hosts left)
+Completed Connect Scan against 127.0.0.27 in 86.68s (62 hosts left)
+Completed Connect Scan against 127.0.0.41 in 86.73s (61 hosts left)
+Completed Connect Scan against 127.0.0.57 in 86.73s (60 hosts left)
+Completed Connect Scan against 127.0.0.9 in 86.84s (59 hosts left)
+Completed Connect Scan against 127.0.0.42 in 87.05s (58 hosts left)
+Completed Connect Scan against 127.0.0.48 in 87.21s (57 hosts left)
+Completed Connect Scan against 127.0.0.56 in 87.21s (56 hosts left)
+Completed Connect Scan against 127.0.0.8 in 87.26s (55 hosts left)
+Completed Connect Scan against 127.0.0.14 in 87.26s (54 hosts left)
+Completed Connect Scan against 127.0.0.34 in 87.26s (53 hosts left)
+Completed Connect Scan against 127.0.0.1 in 87.37s (52 hosts left)
+Completed Connect Scan against 127.0.0.18 in 87.42s (51 hosts left)
+Completed Connect Scan against 127.0.0.26 in 87.42s (50 hosts left)
+Completed Connect Scan against 127.0.0.47 in 87.42s (49 hosts left)
+Completed Connect Scan against 127.0.0.49 in 87.42s (48 hosts left)
+Completed Connect Scan against 127.0.0.52 in 87.42s (47 hosts left)
+Completed Connect Scan against 127.0.0.7 in 87.53s (46 hosts left)
+Completed Connect Scan against 127.0.0.23 in 87.53s (45 hosts left)
+Completed Connect Scan against 127.0.0.33 in 87.53s (44 hosts left)
+Completed Connect Scan against 127.0.0.6 in 87.58s (43 hosts left)
+Completed Connect Scan against 127.0.0.15 in 87.58s (42 hosts left)
+Completed Connect Scan against 127.0.0.46 in 87.58s (41 hosts left)
+Completed Connect Scan against 127.0.0.28 in 87.64s (40 hosts left)
+Completed Connect Scan against 127.0.0.35 in 87.64s (39 hosts left)
+Completed Connect Scan against 127.0.0.21 in 87.74s (38 hosts left)
+Completed Connect Scan against 127.0.0.45 in 87.74s (37 hosts left)
+Completed Connect Scan against 127.0.0.64 in 87.74s (36 hosts left)
+Completed Connect Scan against 127.0.0.30 in 87.80s (35 hosts left)
+Completed Connect Scan against 127.0.0.51 in 87.80s (34 hosts left)
+Completed Connect Scan against 127.0.0.19 in 87.85s (33 hosts left)
+Completed Connect Scan against 127.0.0.29 in 87.85s (32 hosts left)
+Completed Connect Scan against 127.0.0.53 in 87.85s (31 hosts left)
+Completed Connect Scan against 127.0.0.55 in 87.85s (30 hosts left)
+Completed Connect Scan against 127.0.0.13 in 87.90s (29 hosts left)
+Completed Connect Scan against 127.0.0.17 in 87.90s (28 hosts left)
+Completed Connect Scan against 127.0.0.54 in 87.90s (27 hosts left)
+Completed Connect Scan against 127.0.0.61 in 87.90s (26 hosts left)
+Completed Connect Scan against 127.0.0.4 in 87.96s (25 hosts left)
+Completed Connect Scan against 127.0.0.24 in 87.96s (24 hosts left)
+Completed Connect Scan against 127.0.0.44 in 87.96s (23 hosts left)
+Completed Connect Scan against 127.0.0.58 in 87.96s (22 hosts left)
+Completed Connect Scan against 127.0.0.62 in 87.96s (21 hosts left)
+Completed Connect Scan against 127.0.0.3 in 88.01s (20 hosts left)
+Completed Connect Scan against 127.0.0.12 in 88.01s (19 hosts left)
+Completed Connect Scan against 127.0.0.25 in 88.01s (18 hosts left)
+Completed Connect Scan against 127.0.0.43 in 88.01s (17 hosts left)
+Completed Connect Scan against 127.0.0.50 in 88.01s (16 hosts left)
+Completed Connect Scan against 127.0.0.2 in 88.06s (15 hosts left)
+Completed Connect Scan against 127.0.0.16 in 88.06s (14 hosts left)
+Completed Connect Scan against 127.0.0.5 in 88.12s (13 hosts left)
+Completed Connect Scan against 127.0.0.10 in 88.12s (12 hosts left)
+Completed Connect Scan against 127.0.0.20 in 88.12s (11 hosts left)
+Completed Connect Scan against 127.0.0.36 in 88.12s (10 hosts left)
+Completed Connect Scan against 127.0.0.11 in 88.17s (9 hosts left)
+Completed Connect Scan against 127.0.0.32 in 88.17s (8 hosts left)
+Completed Connect Scan against 127.0.0.39 in 88.17s (7 hosts left)
+Completed Connect Scan against 127.0.0.40 in 88.17s (6 hosts left)
+Completed Connect Scan against 127.0.0.60 in 88.17s (5 hosts left)
+Completed Connect Scan against 127.0.0.63 in 88.17s (4 hosts left)
+Completed Connect Scan against 127.0.0.31 in 88.19s (3 hosts left)
+Completed Connect Scan against 127.0.0.37 in 88.19s (2 hosts left)
+Completed Connect Scan against 127.0.0.38 in 88.19s (1 host left)
+Completed Connect Scan at 21:26, 88.19s elapsed (64000 total ports)
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.024s latency).
+All 1000 scanned ports on localhost (127.0.0.1) are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.2
+Host is up (0.022s latency).
+All 1000 scanned ports on 127.0.0.2 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.3
+Host is up (0.024s latency).
+All 1000 scanned ports on 127.0.0.3 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.4
+Host is up (0.025s latency).
+All 1000 scanned ports on 127.0.0.4 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.5
+Host is up (0.031s latency).
+All 1000 scanned ports on 127.0.0.5 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.6
+Host is up (0.027s latency).
+All 1000 scanned ports on 127.0.0.6 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.7
+Host is up (0.028s latency).
+All 1000 scanned ports on 127.0.0.7 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.8
+Host is up (0.029s latency).
+All 1000 scanned ports on 127.0.0.8 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.9
+Host is up (0.025s latency).
+All 1000 scanned ports on 127.0.0.9 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.10
+Host is up (0.029s latency).
+All 1000 scanned ports on 127.0.0.10 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.11
+Host is up (0.028s latency).
+All 1000 scanned ports on 127.0.0.11 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.12
+Host is up (0.026s latency).
+All 1000 scanned ports on 127.0.0.12 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.13
+Host is up (0.030s latency).
+All 1000 scanned ports on 127.0.0.13 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.14
+Host is up (0.025s latency).
+All 1000 scanned ports on 127.0.0.14 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.15
+Host is up (0.022s latency).
+All 1000 scanned ports on 127.0.0.15 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.16
+Host is up (0.026s latency).
+All 1000 scanned ports on 127.0.0.16 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.17
+Host is up (0.032s latency).
+All 1000 scanned ports on 127.0.0.17 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.18
+Host is up (0.024s latency).
+All 1000 scanned ports on 127.0.0.18 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.19
+Host is up (0.028s latency).
+All 1000 scanned ports on 127.0.0.19 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.20
+Host is up (0.026s latency).
+All 1000 scanned ports on 127.0.0.20 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.21
+Host is up (0.024s latency).
+All 1000 scanned ports on 127.0.0.21 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.22
+Host is up (0.024s latency).
+All 1000 scanned ports on 127.0.0.22 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.23
+Host is up (0.023s latency).
+All 1000 scanned ports on 127.0.0.23 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.24
+Host is up (0.025s latency).
+All 1000 scanned ports on 127.0.0.24 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.25
+Host is up (0.026s latency).
+All 1000 scanned ports on 127.0.0.25 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.26
+Host is up (0.027s latency).
+All 1000 scanned ports on 127.0.0.26 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.27
+Host is up (0.023s latency).
+All 1000 scanned ports on 127.0.0.27 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.28
+Host is up (0.027s latency).
+All 1000 scanned ports on 127.0.0.28 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.29
+Host is up (0.028s latency).
+All 1000 scanned ports on 127.0.0.29 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.30
+Host is up (0.028s latency).
+All 1000 scanned ports on 127.0.0.30 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.31
+Host is up (0.018s latency).
+All 1000 scanned ports on 127.0.0.31 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.32
+Host is up (0.027s latency).
+All 1000 scanned ports on 127.0.0.32 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.33
+Host is up (0.023s latency).
+All 1000 scanned ports on 127.0.0.33 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.34
+Host is up (0.024s latency).
+All 1000 scanned ports on 127.0.0.34 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.35
+Host is up (0.024s latency).
+All 1000 scanned ports on 127.0.0.35 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.36
+Host is up (0.024s latency).
+All 1000 scanned ports on 127.0.0.36 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.37
+Host is up (0.014s latency).
+All 1000 scanned ports on 127.0.0.37 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.38
+Host is up (0.021s latency).
+All 1000 scanned ports on 127.0.0.38 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.39
+Host is up (0.026s latency).
+All 1000 scanned ports on 127.0.0.39 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.40
+Host is up (0.026s latency).
+All 1000 scanned ports on 127.0.0.40 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.41
+Host is up (0.027s latency).
+All 1000 scanned ports on 127.0.0.41 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.42
+Host is up (0.022s latency).
+All 1000 scanned ports on 127.0.0.42 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.43
+Host is up (0.025s latency).
+All 1000 scanned ports on 127.0.0.43 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.44
+Host is up (0.024s latency).
+All 1000 scanned ports on 127.0.0.44 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.45
+Host is up (0.024s latency).
+All 1000 scanned ports on 127.0.0.45 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.46
+Host is up (0.028s latency).
+All 1000 scanned ports on 127.0.0.46 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.47
+Host is up (0.028s latency).
+All 1000 scanned ports on 127.0.0.47 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.48
+Host is up (0.029s latency).
+All 1000 scanned ports on 127.0.0.48 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.49
+Host is up (0.027s latency).
+All 1000 scanned ports on 127.0.0.49 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.50
+Host is up (0.024s latency).
+All 1000 scanned ports on 127.0.0.50 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.51
+Host is up (0.025s latency).
+All 1000 scanned ports on 127.0.0.51 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.52
+Host is up (0.026s latency).
+All 1000 scanned ports on 127.0.0.52 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.53
+Host is up (0.022s latency).
+All 1000 scanned ports on 127.0.0.53 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.54
+Host is up (0.021s latency).
+All 1000 scanned ports on 127.0.0.54 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.55
+Host is up (0.019s latency).
+All 1000 scanned ports on 127.0.0.55 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.56
+Host is up (0.024s latency).
+All 1000 scanned ports on 127.0.0.56 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.57
+Host is up (0.025s latency).
+All 1000 scanned ports on 127.0.0.57 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.58
+Host is up (0.020s latency).
+All 1000 scanned ports on 127.0.0.58 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.59
+Host is up (0.017s latency).
+All 1000 scanned ports on 127.0.0.59 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.60
+Host is up (0.018s latency).
+All 1000 scanned ports on 127.0.0.60 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.61
+Host is up (0.016s latency).
+All 1000 scanned ports on 127.0.0.61 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.62
+Host is up (0.016s latency).
+All 1000 scanned ports on 127.0.0.62 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.63
+Host is up (0.018s latency).
+All 1000 scanned ports on 127.0.0.63 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 127.0.0.64
+Host is up (0.018s latency).
+All 1000 scanned ports on 127.0.0.64 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Initiating Connect Scan at 21:26
+Scanning 64 hosts [1000 ports/host]
+Stats: 0:01:43 elapsed; 65 hosts completed (128 up), 64 undergoing Connect Scan
+Connect Scan Timing: About 10.21% done; ETC: 21:27 (0:01:28 remaining)
+Stats: 0:01:46 elapsed; 65 hosts completed (128 up), 64 undergoing Connect Scan
+Connect Scan Timing: About 13.68% done; ETC: 21:27 (0:01:28 remaining)
+
+~ $ nmap 127.0.0.0/24 -v -sn
+Starting Nmap 7.98 ( https://nmap.org ) at 2025-10-20 21:26 +0530
+Initiating Ping Scan at 21:26
+Scanning 256 hosts [2 ports/host]
+Completed Ping Scan at 21:26, 0.37s elapsed (256 total hosts)
+Initiating Parallel DNS resolution of 254 hosts. at 21:26
+Completed Parallel DNS resolution of 254 hosts. at 21:26, 4.01s elapsed
+Nmap scan report for 127.0.0.0 [host down]
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.012s latency).
+Nmap scan report for 127.0.0.2
+Host is up (0.010s latency).
+Nmap scan report for 127.0.0.3
+Host is up (0.0091s latency).
+Nmap scan report for 127.0.0.4
+Host is up (0.0080s latency).
+Nmap scan report for 127.0.0.5
+Host is up (0.0067s latency).
+Nmap scan report for 127.0.0.6
+Host is up (0.0053s latency).
+Nmap scan report for 127.0.0.7
+Host is up (0.0041s latency).
+Nmap scan report for 127.0.0.8
+Host is up (0.0030s latency).
+Nmap scan report for 127.0.0.9
+Host is up (0.0015s latency).
+Nmap scan report for 127.0.0.10
+Host is up (0.00014s latency).
+Nmap scan report for 127.0.0.11
+Host is up (0.022s latency).
+Nmap scan report for 127.0.0.12
+Host is up (0.021s latency).
+Nmap scan report for 127.0.0.13
+Host is up (0.025s latency).
+Nmap scan report for 127.0.0.14
+Host is up (0.024s latency).
+Nmap scan report for 127.0.0.15
+Host is up (0.023s latency).
+Nmap scan report for 127.0.0.16
+Host is up (0.021s latency).
+Nmap scan report for 127.0.0.17
+Host is up (0.020s latency).
+Nmap scan report for 127.0.0.18
+Host is up (0.019s latency).
+Nmap scan report for 127.0.0.19
+Host is up (0.017s latency).
+Nmap scan report for 127.0.0.20
+Host is up (0.016s latency).
+Nmap scan report for 127.0.0.21
+Host is up (0.015s latency).
+Nmap scan report for 127.0.0.22
+Host is up (0.013s latency).
+Nmap scan report for 127.0.0.23
+Host is up (0.012s latency).
+Nmap scan report for 127.0.0.24
+Host is up (0.011s latency).
+Nmap scan report for 127.0.0.25
+Host is up (0.0094s latency).
+Nmap scan report for 127.0.0.26
+Host is up (0.0082s latency).
+Nmap scan report for 127.0.0.27
+Host is up (0.0069s latency).
+Nmap scan report for 127.0.0.28
+Host is up (0.0051s latency).
+Nmap scan report for 127.0.0.29
+Host is up (0.0039s latency).
+Nmap scan report for 127.0.0.30
+Host is up (0.0026s latency).
+Nmap scan report for 127.0.0.31
+Host is up (0.0014s latency).
+Nmap scan report for 127.0.0.32
+Host is up (0.00016s latency).
+Nmap scan report for 127.0.0.33
+Host is up (0.019s latency).
+Nmap scan report for 127.0.0.34
+Host is up (0.018s latency).
+Nmap scan report for 127.0.0.35
+Host is up (0.051s latency).
+Nmap scan report for 127.0.0.36
+Host is up (0.049s latency).
+Nmap scan report for 127.0.0.37
+Host is up (0.048s latency).
+Nmap scan report for 127.0.0.38
+Host is up (0.047s latency).
+Nmap scan report for 127.0.0.39
+Host is up (0.046s latency).
+Nmap scan report for 127.0.0.40
+Host is up (0.045s latency).
+Nmap scan report for 127.0.0.41
+Host is up (0.044s latency).
+Nmap scan report for 127.0.0.42
+Host is up (0.042s latency).
+Nmap scan report for 127.0.0.43
+Host is up (0.041s latency).
+Nmap scan report for 127.0.0.44
+Host is up (0.040s latency).
+Nmap scan report for 127.0.0.45
+Host is up (0.039s latency).
+Nmap scan report for 127.0.0.46
+Host is up (0.037s latency).
+Nmap scan report for 127.0.0.47
+Host is up (0.036s latency).
+Nmap scan report for 127.0.0.48
+Host is up (0.034s latency).
+Nmap scan report for 127.0.0.49
+Host is up (0.033s latency).
+Nmap scan report for 127.0.0.50
+Host is up (0.031s latency).
+Nmap scan report for 127.0.0.51
+Host is up (0.029s latency).
+Nmap scan report for 127.0.0.52
+Host is up (0.028s latency).
+Nmap scan report for 127.0.0.53
+Host is up (0.027s latency).
+Nmap scan report for 127.0.0.54
+Host is up (0.025s latency).
+Nmap scan report for 127.0.0.55
+Host is up (0.024s latency).
+Nmap scan report for 127.0.0.56
+Host is up (0.022s latency).
+Nmap scan report for 127.0.0.57
+Host is up (0.021s latency).
+Nmap scan report for 127.0.0.58
+Host is up (0.020s latency).
+Nmap scan report for 127.0.0.59
+Host is up (0.018s latency).
+Nmap scan report for 127.0.0.60
+Host is up (0.017s latency).
+Nmap scan report for 127.0.0.61
+Host is up (0.016s latency).
+Nmap scan report for 127.0.0.62
+Host is up (0.015s latency).
+Nmap scan report for 127.0.0.63
+Host is up (0.013s latency).
+Nmap scan report for 127.0.0.64
+Host is up (0.012s latency).
+Nmap scan report for 127.0.0.65
+Host is up (0.011s latency).
+Nmap scan report for 127.0.0.66
+Host is up (0.0090s latency).
+Nmap scan report for 127.0.0.67
+Host is up (0.0078s latency).
+Nmap scan report for 127.0.0.68
+Host is up (0.0066s latency).
+Nmap scan report for 127.0.0.69
+Host is up (0.0053s latency).
+Nmap scan report for 127.0.0.70
+Host is up (0.0042s latency).
+Nmap scan report for 127.0.0.71
+Host is up (0.0030s latency).
+Nmap scan report for 127.0.0.72
+Host is up (0.0014s latency).
+Nmap scan report for 127.0.0.73
+Host is up (0.00019s latency).
+Nmap scan report for 127.0.0.74
+Host is up (0.016s latency).
+Nmap scan report for 127.0.0.75
+Host is up (0.015s latency).
+Nmap scan report for 127.0.0.76
+Host is up (0.050s latency).
+Nmap scan report for 127.0.0.77
+Host is up (0.049s latency).
+Nmap scan report for 127.0.0.78
+Host is up (0.048s latency).
+Nmap scan report for 127.0.0.79
+Host is up (0.047s latency).
+Nmap scan report for 127.0.0.80
+Host is up (0.046s latency).
+Nmap scan report for 127.0.0.81
+Host is up (0.045s latency).
+Nmap scan report for 127.0.0.82
+Host is up (0.043s latency).
+Nmap scan report for 127.0.0.83
+Host is up (0.042s latency).
+Nmap scan report for 127.0.0.84
+Host is up (0.041s latency).
+Nmap scan report for 127.0.0.85
+Host is up (0.040s latency).
+Nmap scan report for 127.0.0.86
+Host is up (0.039s latency).
+Nmap scan report for 127.0.0.87
+Host is up (0.038s latency).
+Nmap scan report for 127.0.0.88
+Host is up (0.036s latency).
+Nmap scan report for 127.0.0.89
+Host is up (0.035s latency).
+Nmap scan report for 127.0.0.90
+Host is up (0.034s latency).
+Nmap scan report for 127.0.0.91
+Host is up (0.033s latency).
+Nmap scan report for 127.0.0.92
+Host is up (0.032s latency).
+Nmap scan report for 127.0.0.93
+Host is up (0.031s latency).
+Nmap scan report for 127.0.0.94
+Host is up (0.029s latency).
+Nmap scan report for 127.0.0.95
+Host is up (0.028s latency).
+Nmap scan report for 127.0.0.96
+Host is up (0.027s latency).
+Nmap scan report for 127.0.0.97
+Host is up (0.026s latency).
+Nmap scan report for 127.0.0.98
+Host is up (0.025s latency).
+Nmap scan report for 127.0.0.99
+Host is up (0.023s latency).
+Nmap scan report for 127.0.0.100
+Host is up (0.022s latency).
+Nmap scan report for 127.0.0.101
+Host is up (0.021s latency).
+Nmap scan report for 127.0.0.102
+Host is up (0.020s latency).
+Nmap scan report for 127.0.0.103
+Host is up (0.019s latency).
+Nmap scan report for 127.0.0.104
+Host is up (0.018s latency).
+Nmap scan report for 127.0.0.105
+Host is up (0.016s latency).
+Nmap scan report for 127.0.0.106
+Host is up (0.015s latency).
+Nmap scan report for 127.0.0.107
+Host is up (0.014s latency).
+Nmap scan report for 127.0.0.108
+Host is up (0.012s latency).
+Nmap scan report for 127.0.0.109
+Host is up (0.011s latency).
+Nmap scan report for 127.0.0.110
+Host is up (0.0098s latency).
+Nmap scan report for 127.0.0.111
+Host is up (0.0085s latency).
+Nmap scan report for 127.0.0.112
+Host is up (0.0074s latency).
+Nmap scan report for 127.0.0.113
+Host is up (0.0061s latency).
+Nmap scan report for 127.0.0.114
+Host is up (0.0048s latency).
+Nmap scan report for 127.0.0.115
+Host is up (0.0032s latency).
+Nmap scan report for 127.0.0.116
+Host is up (0.0014s latency).
+Nmap scan report for 127.0.0.117
+Host is up (0.00016s latency).
+Nmap scan report for 127.0.0.118
+Host is up (0.013s latency).
+Nmap scan report for 127.0.0.119
+Host is up (0.012s latency).
+Nmap scan report for 127.0.0.120
+Host is up (0.050s latency).
+Nmap scan report for 127.0.0.121
+Host is up (0.049s latency).
+Nmap scan report for 127.0.0.122
+Host is up (0.047s latency).
+Nmap scan report for 127.0.0.123
+Host is up (0.046s latency).
+Nmap scan report for 127.0.0.124
+Host is up (0.044s latency).
+Nmap scan report for 127.0.0.125
+Host is up (0.043s latency).
+Nmap scan report for 127.0.0.126
+Host is up (0.042s latency).
+Nmap scan report for 127.0.0.127
+Host is up (0.040s latency).
+Nmap scan report for 127.0.0.128
+Host is up (0.039s latency).
+Nmap scan report for 127.0.0.129
+Host is up (0.037s latency).
+Nmap scan report for 127.0.0.130
+Host is up (0.035s latency).
+Nmap scan report for 127.0.0.131
+Host is up (0.034s latency).
+Nmap scan report for 127.0.0.132
+Host is up (0.032s latency).
+Nmap scan report for 127.0.0.133
+Host is up (0.031s latency).
+Nmap scan report for 127.0.0.134
+Host is up (0.030s latency).
+Nmap scan report for 127.0.0.135
+Host is up (0.028s latency).
+Nmap scan report for 127.0.0.136
+Host is up (0.027s latency).
+Nmap scan report for 127.0.0.137
+Host is up (0.025s latency).
+Nmap scan report for 127.0.0.138
+Host is up (0.024s latency).
+Nmap scan report for 127.0.0.139
+Host is up (0.023s latency).
+Nmap scan report for 127.0.0.140
+Host is up (0.021s latency).
+Nmap scan report for 127.0.0.141
+Host is up (0.020s latency).
+Nmap scan report for 127.0.0.142
+Host is up (0.018s latency).
+Nmap scan report for 127.0.0.143
+Host is up (0.017s latency).
+Nmap scan report for 127.0.0.144
+Host is up (0.016s latency).
+Nmap scan report for 127.0.0.145
+Host is up (0.014s latency).
+Nmap scan report for 127.0.0.146
+Host is up (0.013s latency).
+Nmap scan report for 127.0.0.147
+Host is up (0.012s latency).
+Nmap scan report for 127.0.0.148
+Host is up (0.010s latency).
+Nmap scan report for 127.0.0.149
+Host is up (0.0088s latency).
+Nmap scan report for 127.0.0.150
+Host is up (0.0073s latency).
+Nmap scan report for 127.0.0.151
+Host is up (0.0059s latency).
+Nmap scan report for 127.0.0.152
+Host is up (0.0045s latency).
+Nmap scan report for 127.0.0.153
+Host is up (0.0030s latency).
+Nmap scan report for 127.0.0.154
+Host is up (0.0016s latency).
+Nmap scan report for 127.0.0.155
+Host is up (0.00016s latency).
+Nmap scan report for 127.0.0.156
+Host is up (0.011s latency).
+Nmap scan report for 127.0.0.157
+Host is up (0.0099s latency).
+Nmap scan report for 127.0.0.158
+Host is up (0.050s latency).
+Nmap scan report for 127.0.0.159
+Host is up (0.049s latency).
+Nmap scan report for 127.0.0.160
+Host is up (0.047s latency).
+Nmap scan report for 127.0.0.161
+Host is up (0.046s latency).
+Nmap scan report for 127.0.0.162
+Host is up (0.044s latency).
+Nmap scan report for 127.0.0.163
+Host is up (0.043s latency).
+Nmap scan report for 127.0.0.164
+Host is up (0.041s latency).
+Nmap scan report for 127.0.0.165
+Host is up (0.040s latency).
+Nmap scan report for 127.0.0.166
+Host is up (0.039s latency).
+Nmap scan report for 127.0.0.167
+Host is up (0.037s latency).
+Nmap scan report for 127.0.0.168
+Host is up (0.036s latency).
+Nmap scan report for 127.0.0.169
+Host is up (0.035s latency).
+Nmap scan report for 127.0.0.170
+Host is up (0.034s latency).
+Nmap scan report for 127.0.0.171
+Host is up (0.033s latency).
+Nmap scan report for 127.0.0.172
+Host is up (0.032s latency).
+Nmap scan report for 127.0.0.173
+Host is up (0.030s latency).
+Nmap scan report for 127.0.0.174
+Host is up (0.029s latency).
+Nmap scan report for 127.0.0.175
+Host is up (0.028s latency).
+Nmap scan report for 127.0.0.176
+Host is up (0.027s latency).
+Nmap scan report for 127.0.0.177
+Host is up (0.026s latency).
+Nmap scan report for 127.0.0.178
+Host is up (0.025s latency).
+Nmap scan report for 127.0.0.179
+Host is up (0.024s latency).
+Nmap scan report for 127.0.0.180
+Host is up (0.023s latency).
+Nmap scan report for 127.0.0.181
+Host is up (0.022s latency).
+Nmap scan report for 127.0.0.182
+Host is up (0.020s latency).
+Nmap scan report for 127.0.0.183
+Host is up (0.019s latency).
+Nmap scan report for 127.0.0.184
+Host is up (0.017s latency).
+Nmap scan report for 127.0.0.185
+Host is up (0.016s latency).
+Nmap scan report for 127.0.0.186
+Host is up (0.014s latency).
+Nmap scan report for 127.0.0.187
+Host is up (0.013s latency).
+Nmap scan report for 127.0.0.188
+Host is up (0.012s latency).
+Nmap scan report for 127.0.0.189
+Host is up (0.010s latency).
+Nmap scan report for 127.0.0.190
+Host is up (0.0089s latency).
+Nmap scan report for 127.0.0.191
+Host is up (0.0073s latency).
+Nmap scan report for 127.0.0.192
+Host is up (0.0059s latency).
+Nmap scan report for 127.0.0.193
+Host is up (0.0045s latency).
+Nmap scan report for 127.0.0.194
+Host is up (0.0031s latency).
+Nmap scan report for 127.0.0.195
+Host is up (0.0016s latency).
+Nmap scan report for 127.0.0.196
+Host is up (0.00018s latency).
+Nmap scan report for 127.0.0.197
+Host is up (0.0086s latency).
+Nmap scan report for 127.0.0.198
+Host is up (0.0073s latency).
+Nmap scan report for 127.0.0.199
+Host is up (0.050s latency).
+Nmap scan report for 127.0.0.200
+Host is up (0.048s latency).
+Nmap scan report for 127.0.0.201
+Host is up (0.047s latency).
+Nmap scan report for 127.0.0.202
+Host is up (0.045s latency).
+Nmap scan report for 127.0.0.203
+Host is up (0.043s latency).
+Nmap scan report for 127.0.0.204
+Host is up (0.041s latency).
+Nmap scan report for 127.0.0.205
+Host is up (0.040s latency).
+Nmap scan report for 127.0.0.206
+Host is up (0.039s latency).
+Nmap scan report for 127.0.0.207
+Host is up (0.037s latency).
+Nmap scan report for 127.0.0.208
+Host is up (0.036s latency).
+Nmap scan report for 127.0.0.209
+Host is up (0.034s latency).
+Nmap scan report for 127.0.0.210
+Host is up (0.033s latency).
+Nmap scan report for 127.0.0.211
+Host is up (0.032s latency).
+Nmap scan report for 127.0.0.212
+Host is up (0.030s latency).
+Nmap scan report for 127.0.0.213
+Host is up (0.029s latency).
+Nmap scan report for 127.0.0.214
+Host is up (0.028s latency).
+Nmap scan report for 127.0.0.215
+Host is up (0.026s latency).
+Nmap scan report for 127.0.0.216
+Host is up (0.025s latency).
+Nmap scan report for 127.0.0.217
+Host is up (0.024s latency).
+Nmap scan report for 127.0.0.218
+Host is up (0.023s latency).
+Nmap scan report for 127.0.0.219
+Host is up (0.021s latency).
+Nmap scan report for 127.0.0.220
+Host is up (0.020s latency).
+Nmap scan report for 127.0.0.221
+Host is up (0.019s latency).
+Nmap scan report for 127.0.0.222
+Host is up (0.017s latency).
+Nmap scan report for 127.0.0.223
+Host is up (0.016s latency).
+Nmap scan report for 127.0.0.224
+Host is up (0.014s latency).
+Nmap scan report for 127.0.0.225
+Host is up (0.013s latency).
+Nmap scan report for 127.0.0.226
+Host is up (0.011s latency).
+Nmap scan report for 127.0.0.227
+Host is up (0.0098s latency).
+Nmap scan report for 127.0.0.228
+Host is up (0.0084s latency).
+Nmap scan report for 127.0.0.229
+Host is up (0.0069s latency).
+Nmap scan report for 127.0.0.230
+Host is up (0.0056s latency).
+Nmap scan report for 127.0.0.231
+Host is up (0.0042s latency).
+Nmap scan report for 127.0.0.232
+Host is up (0.0029s latency).
+Nmap scan report for 127.0.0.233
+Host is up (0.0014s latency).
+Nmap scan report for 127.0.0.234
+Host is up (0.00016s latency).
+Nmap scan report for 127.0.0.235
+Host is up (0.0062s latency).
+Nmap scan report for 127.0.0.236
+Host is up (0.0049s latency).
+Nmap scan report for 127.0.0.237
+Host is up (0.050s latency).
+Nmap scan report for 127.0.0.238
+Host is up (0.049s latency).
+Nmap scan report for 127.0.0.239
+Host is up (0.047s latency).
+Nmap scan report for 127.0.0.240
+Host is up (0.046s latency).
+Nmap scan report for 127.0.0.241
+Host is up (0.044s latency).
+Nmap scan report for 127.0.0.242
+Host is up (0.043s latency).
+Nmap scan report for 127.0.0.243
+Host is up (0.040s latency).
+Nmap scan report for 127.0.0.244
+Host is up (0.039s latency).
+Nmap scan report for 127.0.0.245
+Host is up (0.038s latency).
+Nmap scan report for 127.0.0.246
+Host is up (0.036s latency).
+Nmap scan report for 127.0.0.247
+Host is up (0.035s latency).
+Nmap scan report for 127.0.0.248
+Host is up (0.033s latency).
+Nmap scan report for 127.0.0.249
+Host is up (0.032s latency).
+Nmap scan report for 127.0.0.250
+Host is up (0.031s latency).
+Nmap scan report for 127.0.0.251
+Host is up (0.030s latency).
+Nmap scan report for 127.0.0.252
+Host is up (0.028s latency).
+Nmap scan report for 127.0.0.253
+Host is up (0.027s latency).
+Nmap scan report for 127.0.0.254
+Host is up (0.026s latency).
+Nmap scan report for 127.0.0.255
+Host is up (0.024s latency).
+Nmap done: 256 IP addresses (255 hosts up) scanned in 4.43 seconds
+~ $ nmap 127.0.0.230 -v
+Starting Nmap 7.98 ( https://nmap.org ) at 2025-10-20 21:27 +0530
+Initiating Ping Scan at 21:27
+Scanning 127.0.0.230 [2 ports]
+Completed Ping Scan at 21:27, 0.00s elapsed (1 total hosts)
+Initiating Parallel DNS resolution of 1 host. at 21:27
+Completed Parallel DNS resolution of 1 host. at 21:27, 0.50s elapsed
+Initiating Connect Scan at 21:27
+Scanning 127.0.0.230 [1000 ports]
+Completed Connect Scan at 21:27, 1.31s elapsed (1000 total ports)
+Nmap scan report for 127.0.0.230
+Host is up (0.0087s latency).
+All 1000 scanned ports on 127.0.0.230 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Read data files from: /data/data/com.termux/files/usr/bin/../share/nmap
+Nmap done: 1 IP address (1 host up) scanned in 1.94 seconds
